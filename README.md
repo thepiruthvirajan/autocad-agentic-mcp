@@ -302,5 +302,4 @@ Current status: **20/20 unit tests passing**.
 ---
 
 ## License
-
-Add your preferred license (e.g., MIT) here before publishing.
+Apache License 2.0
